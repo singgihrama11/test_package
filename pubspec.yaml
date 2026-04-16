@@ -1,0 +1,22 @@
+name: test_package
+description: A Flutter package providing a customizable counter widget with increment functionality and Material Design support.
+version: 1.0.0
+homepage: https://github.com/yourusername/test_package
+repository: https://github.com/yourusername/test_package
+issue_tracker: https://github.com/yourusername/test_package/issues
+
+environment:
+  sdk: ^3.10.3
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
