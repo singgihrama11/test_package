@@ -115,7 +115,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
-  singgih_counter_widget_xyz:
+  singgih_counter_widget:
     dependency: "direct main"
     description:
       path: ".."

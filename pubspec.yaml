@@ -1,9 +1,9 @@
-name: singgih_counter_widget_xyz
+name: singgih_counter_widget
 description: A Flutter package providing a customizable counter widget with increment functionality and Material Design support.
 version: 1.0.0
-homepage: https://github.com/yourusername/singgih_counter_widget_xyz
-repository: https://github.com/yourusername/singgih_counter_widget_xyz
-issue_tracker: https://github.com/yourusername/singgih_counter_widget_xyz/issues
+homepage: https://github.com/singgihrama11/singgih_counter_widget
+repository: https://github.com/singgihrama11/singgih_counter_widget
+issue_tracker: https://github.com/singgihrama11/singgih_counter_widget/issues
 
 environment:
   sdk: ^3.10.3

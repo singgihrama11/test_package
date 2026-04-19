@@ -1,5 +1,5 @@
-name: singgih_counter_widget_xyz_example
-description: Demonstrates how to use the singgih_counter_widget_xyz Flutter package.
+name: singgih_counter_widget_example
+description: Demonstrates how to use the singgih_counter_widget Flutter package.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  singgih_counter_widget_xyz:
+  singgih_counter_widget:
     path: ../
 
 dev_dependencies:

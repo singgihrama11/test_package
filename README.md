@@ -1,4 +1,4 @@
-# test_package
+# singgih_counter_widget
 
 A Flutter package providing a customizable counter widget with increment functionality and Material Design support.
 
@@ -10,11 +10,11 @@ A Flutter package providing a customizable counter widget with increment functio
 
 ## Getting Started
 
-Add `test_package` to your `pubspec.yaml`:
+Add `singgih_counter_widget` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  test_package: ^1.0.0
+  singgih_counter_widget: ^1.0.0
 ```
 
 Then run:
@@ -26,7 +26,7 @@ flutter pub get
 ## Usage
 
 ```dart
-import 'package:test_package/test_package.dart';
+import 'package:singgih_counter_widget/singgih_counter_widget.dart';
 
 MaterialApp(
   home: CounterPage(title: 'My Counter'),
@@ -36,7 +36,7 @@ MaterialApp(
 ## Additional Information
 
 For issues and feature requests, please file them on the
-[issue tracker](https://github.com/yourusername/test_package/issues).
+[issue tracker](https://github.com/yourusername/singgih_counter_widget/issues).
 
 Contributions are welcome — open a pull request on
-[GitHub](https://github.com/yourusername/test_package).
+[GitHub](https://github.com/yourusername/singgih_counter_widget).

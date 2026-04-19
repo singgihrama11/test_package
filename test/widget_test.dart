@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:singgih_counter_widget_xyz/singgih_counter_widget_xyz.dart';
+import 'package:singgih_counter_widget/singgih_counter_widget.dart';
 
 void main() {
   testWidgets('Counter starts at zero', (WidgetTester tester) async {
