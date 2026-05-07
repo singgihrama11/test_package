@@ -1,22 +1,28 @@
 name: singgih_counter_widget
-description: A Flutter package providing a customizable counter widget with increment functionality and Material Design support.
-version: 1.0.0
-homepage: https://github.com/singgihrama11/singgih_counter_widget
-repository: https://github.com/singgihrama11/singgih_counter_widget
-issue_tracker: https://github.com/singgihrama11/singgih_counter_widget/issues
+description: A Flutter package providing a customizable counter widget and a live chat widget powered by WebView.
+version: 1.0.6
+homepage: https://github.com/singgihrama11/test_package
+repository: https://github.com/singgihrama11/test_package
+issue_tracker: https://github.com/singgihrama11/test_package/issues
 
 environment:
-  sdk: ^3.10.3
+  sdk: ">=3.0.0 <4.0.0"
   flutter: ">=3.0.0"
 
 dependencies:
+  connectivity_plus: ^7.1.1
   flutter:
     sdk: flutter
+  webview_flutter: ^4.13.1
+  webview_flutter_android: ^4.11.0
 
 dev_dependencies:
+  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/images/

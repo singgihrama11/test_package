@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(flutter pub *)",
-      "Bash(flutter test *)"
+      "Bash(flutter test *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)"
     ]
   }
 }
